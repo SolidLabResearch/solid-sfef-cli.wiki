@@ -402,14 +402,47 @@ To sleep: perchance to dream: ay, there's the rub;"
         />
     </form>
 </template>
+
+<script lang="ts">
+import { defineComponent } from "vue";
+import BasicInput from "./form-elements/BasicInput.vue";
+import BasicFieldset from "./form-elements/BasicFieldset.vue";
+import BasicButton from "./form-elements/BasicButton.vue";
+import BasicTextArea from "./form-elements/BasicTextArea.vue";
+import BasicSelect from "./form-elements/BasicSelect.vue";
+
+export default defineComponent({
+    name: "FormTest",
+    components: {
+        BasicInput,
+        BasicFieldset,
+        BasicButton,
+        BasicTextArea,
+        BasicSelect,
+    },
+    props: {
+        formId: {
+            type: String,
+            default: "form-test",
+        },
+        formIdTwo: {
+            type: String,
+            default: "form-test-two",
+        },
+        formIdThree: {
+            type: String,
+            default: "form-test-three",
+        },
+    },
+});
+</script>
 ```
 
-
-
-
-
-
-
-## Forms without styles
+## FormExample.vue without styles
 
 <img width="517" alt="image" src="https://github.com/SolidLabResearch/solid-sfef-cli/assets/127122965/765c0334-2001-41be-8a1b-f749c35e694f">
+
+## FormExample.vue with minimal styles
+
+![image](https://github.com/SolidLabResearch/solid-sfef-cli/assets/127122965/520c5fe3-b27e-4b94-9bfc-4af90fdc63ea)
+
