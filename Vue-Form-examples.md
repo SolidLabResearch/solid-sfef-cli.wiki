@@ -16,7 +16,6 @@ e.g. for **BasicInput.vue**:
 for the **input** element, we are considering following attributes :
 
 _type, id, name, accept, alt, autocomplete, capture, checked, dirname, disabled, form, formaction, formenctype, formmethod, formvalidate, formtarget, height, list, max, maxlength, min, minlength, multiple, pattern, placeholder, popovertarget, popovertargetaction, readonly, required, size, src, step, value_ and  _width_,
-
 along with _aria-describedby and some CSS classes_.
 
 On top, one or more CSS classes could be set on wrapper level (around the label and input).
