@@ -1,5 +1,20 @@
 # Vue Form example
 
+FormExample.vue is intended to test and show the options available in pre-defined Basic components:
+
+- BasicButton.vue
+- BasicFieldset.vue
+- BasicInput.vue
+- BasicOption.vue
+- BasicSelect.vue
+- BasicTextarea.vue
+
+As previously commented all possible attributes an interdependencies are taking in account.
+
+e.g. for **BasicInput.vue** we are considering following attributes for the **<input>** element:
+_type, id, name, accept, alt, autocomplete, capture, checked, dirname, disabled, form, formaction, formenctype, formmethod, formvalidate, formtarget, height, list, max, maxlength, min, minlength, multiple, pattern, placeholder, popovertarget, popovertargetaction, readonly, required, size, src, step, value_ and  _width_, along with _aria-describedby and class_.
+
+
 ## FormExample.vue
 
 ```vue
@@ -441,15 +456,16 @@ export default defineComponent({
 
 ## FormExample.vue without styles
 
-Render form in Chrome
-
 ![image](https://github.com/SolidLabResearch/solid-sfef-cli/assets/127122965/775829c1-5f6e-4575-86a7-02f6d1b9d87c)
 
+(Render form in Chrome)
 
 ## FormExample.vue with minimal styles
 
-Render form in Chrome
+The outline color **green** and **red** around the form elements are using default pseudo-classes **:valid** and **:invalid** as an indication of the default form validation.
+
+
 
 ![image](https://github.com/SolidLabResearch/solid-sfef-cli/assets/127122965/520c5fe3-b27e-4b94-9bfc-4af90fdc63ea)
 
-The outline color **green** and **red** around the form elements are using default pseudo-classes **:valid** and **:invalid** as an indication of the default form validation.
+(Render form in Chrome)
