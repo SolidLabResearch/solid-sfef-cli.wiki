@@ -11,11 +11,12 @@ FormExample.vue is intended to test and show the options available in pre-define
 
 As previously commented all possible attributes an interdependencies are taking in account.
 
-e.g.
+e.g. for **BasicInput.vue**:
 
-for **BasicInput.vue** we are considering following attributes for the **input** element:
+for the **input** element, we are considering following attributes :
 
-_type, id, name, accept, alt, autocomplete, capture, checked, dirname, disabled, form, formaction, formenctype, formmethod, formvalidate, formtarget, height, list, max, maxlength, min, minlength, multiple, pattern, placeholder, popovertarget, popovertargetaction, readonly, required, size, src, step, value_ and  _width_, along with _aria-describedby and class_.
+_type, id, name, accept, alt, autocomplete, capture, checked, dirname, disabled, form, formaction, formenctype, formmethod, formvalidate, formtarget, height, list, max, maxlength, min, minlength, multiple, pattern, placeholder, popovertarget, popovertargetaction, readonly, required, size, src, step, value_ and  _width_,
+along with _aria-describedby and some CSS classes_.
 
 On top, one or more CSS classes could be set on wrapper level (around the label and input).
 
