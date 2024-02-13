@@ -40,7 +40,7 @@ The possibility to add additional information (floating, second line, hover,..) 
 translates to
 
 ```html
-<div class="basic-input label-block-- label-after-- label-float--">
+<div class="basic-input">
    <div class="input-label">
       <label for="place-name">Place name *</label>
       <span id="place-name-info" class="xtra-info">Name of the place or area.</span>
