@@ -48,7 +48,9 @@
             :inputForm="formId"
             inputPlaceholder="Type postal code"
             inputLabel="Postal code"
+            inputLabelClass="input-label"
             inputAdditionalInfo="For a valid postal code, it must be: 2 letters + 4 digits"
+            inputLabelInfoClass="xtra-info"
             inputPattern="[a-z A-Z]{2}[0-9]{4}"
         />
         <BasicInput
@@ -375,8 +377,7 @@ To sleep: perchance to dream: ay, there's the rub;"
         <BasicSelect
             :selectForm="formIdThree"
             selectName="select-two"
-            selectLabel="Select another
-        option: "
+            selectLabel="Select another option from the groups: "
             :selectOptions="[
                 { label: 'Please select an option', value: '', disabled: true, selected: true },
             ]"
