@@ -222,7 +222,7 @@ Related to the label, there's again an option to add some CSS classes to it, as 
             inputId="button-id"
             inputName="button-name"
             :inputForm="formId"
-            inputLabel="Button with type='button'"
+            inputLabel="Input with type='button'"
             inputValue="button-clicked"
         />
         <BasicInput
