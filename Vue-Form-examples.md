@@ -451,4 +451,4 @@ Render form in Chrome
 
 ![image](https://github.com/SolidLabResearch/solid-sfef-cli/assets/127122965/520c5fe3-b27e-4b94-9bfc-4af90fdc63ea)
 
-The outline color **green** or **red** around the form elements are using default pseudo-classes **:valid** and **:invalid** as indication of the default form validation.
+The outline color **green** and **red** around the form elements are using default pseudo-classes **:valid** and **:invalid** as an indication of the default form validation.
