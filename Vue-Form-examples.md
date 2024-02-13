@@ -38,7 +38,7 @@ The possibility to add additional information (floating, second line, hover,..) 
         />
 ```
 
-translates to
+which translates to
 
 ```html
 <div class="basic-input input-wrapper">
