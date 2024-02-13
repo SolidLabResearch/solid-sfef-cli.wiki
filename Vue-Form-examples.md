@@ -29,6 +29,8 @@ The possibility to add additional information (floating, second line, hover,..) 
             inputId="place-name"
             inputName="place-name"
             :inputForm="formId"
+            inputWrapperClass="input-wrapper"
+            inputClass="input-input"
             inputLabel="Place name *"
             inputAdditionalInfo="Name of the place or area."
             inputLabelClass="input-label"
@@ -40,12 +42,13 @@ The possibility to add additional information (floating, second line, hover,..) 
 translates to
 
 ```html
-<div class="basic-input">
+<div class="basic-input input-wrapper">
    <div class="input-label">
       <label for="place-name">Place name *</label>
       <span id="place-name-info" class="xtra-info">Name of the place or area.</span>
    </div>
-   <input class="" type="text" id="place-name" name="place-name" form="form-address" required="" aria-describedby="place-name-info">
+   <input class="input-input" type="text" id="place-name" name="place-name"
+          form="form-address" required="" aria-describedby="place-name-info">
 </div>
 ```
 
