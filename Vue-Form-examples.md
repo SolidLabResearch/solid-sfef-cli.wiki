@@ -1,6 +1,6 @@
 # Vue Form example
 
-FormExample.vue is intended to test and show the options available in pre-defined Basic components:
+The file FormExample.vue is intended to show/test the options available in pre-defined Vue Basic components:
 
 - BasicButton.vue
 - BasicFieldset.vue
@@ -16,11 +16,38 @@ e.g. for **BasicInput.vue**:
 for the **input** element, we are considering following attributes :
 
 _type, id, name, accept, alt, autocomplete, capture, checked, dirname, disabled, form, formaction, formenctype, formmethod, formvalidate, formtarget, height, list, max, maxlength, min, minlength, multiple, pattern, placeholder, popovertarget, popovertargetaction, readonly, required, size, src, step, value_ and  _width_,
-along with _aria-describedby and some CSS classes_.
+along with _aria-describedby_ and some CSS classes.
 
-On top, one or more CSS classes could be set on wrapper level (around the label and input).
+On the wrapper element (around the label and input) it's possible to add one or more CSS classes (inputWrapperClass).
 
-Related to the label, there's again an option to add some CSS classes to it, as well as add additional information to display (floating, second line, hover,..): extra text and some CSS classes attached to it.
+Related to the label, there's again an option to add one or more CSS classes to it (inputLabelClass)
+The possibility to add additional information (floating, second line, hover,..) is also available, along with one or more CSS classes (inputAdditionalInfo and inputLabelInfoClass).
+
+```vue
+        <BasicInput
+            inputType="text"
+            inputId="place-name"
+            inputName="place-name"
+            :inputForm="formId"
+            inputLabel="Place name *"
+            inputAdditionalInfo="Name of the place or area."
+            inputLabelClass="input-label"
+            inputLabelInfoClass="xtra-info"
+            :inputRequired="true"
+        />
+```
+
+translates to
+
+```html
+<div class="basic-input label-block-- label-after-- label-float--">
+   <div class="input-label">
+      <label for="place-name">Place name *</label>
+      <span id="place-name-info" class="xtra-info">Name of the place or area.</span>
+   </div>
+   <input class="" type="text" id="place-name" name="place-name" form="form-address" required="" aria-describedby="place-name-info">
+</div>
+```
 
 ## FormExample.vue
 
