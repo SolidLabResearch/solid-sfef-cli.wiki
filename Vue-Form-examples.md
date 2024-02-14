@@ -51,7 +51,7 @@ which translates to
 </div>
 ```
 
-## FormExample.vue
+## FormExample.vue code
 
 ```vue
 <template>
