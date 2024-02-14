@@ -383,7 +383,7 @@ import { BasicTextAreaComponent } from '../BasicTextArea/BasicTextArea.component
 import { BasicSelectComponent } from '../BasicSelect/BasicSelect.component';
 
 @Component({
-  selector: 'app-form',
+  selector: 'app-form-example',
   standalone: true,
   imports: [
     BasicInputComponent,
@@ -401,3 +401,17 @@ export class FormComponent {
   formId2: string = 'myFormId2';
 }
 ```
+
+## FormExample.vue without styles
+
+![image_Angular_no_styles](https://github.com/SolidLabResearch/solid-sfef-cli/assets/127122965/f5b9aa99-08a6-4617-9c7e-7f8cc8513a63)
+
+(screenshot from Chrome)
+
+## FormExample.vue with minimal styles
+
+The outline color **green** and **red** around the form elements are using default pseudo-classes `:valid` and `:invalid` as an indication of the default form validation.
+
+![image_Angular_styles](https://github.com/SolidLabResearch/solid-sfef-cli/assets/127122965/ee852057-e0df-4a63-a376-ea84e88b46bc)
+
+(screenshot from Chrome)
