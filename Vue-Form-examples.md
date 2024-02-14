@@ -2,12 +2,12 @@
 
 The file FormExample.vue is intended to show/test the options available in pre-defined Vue Basic components:
 
-- BasicButton.vue
-- BasicFieldset.vue
-- BasicInput.vue
-- BasicOption.vue
-- BasicSelect.vue
-- BasicTextarea.vue
+- .assets/vue/components/BasicButton.vue
+- .assets/vue/components/BasicFieldset.vue
+- .assets/vue/components/BasicInput.vue
+- .assets/vue/components/BasicOption.vue
+- .assets/vue/components/BasicSelect.vue
+- .assets/vue/components/BasicTextarea.vue
 
 As previously commented all possible attributes an interdependencies are taking in account.
 
