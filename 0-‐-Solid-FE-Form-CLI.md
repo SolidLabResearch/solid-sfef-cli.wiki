@@ -1,76 +1,127 @@
 # Solid FE Form CLI
 
-The Solid Front End Form CLI is meant to help creating forms on Vue/Angular frameworks from SHACL (Shapes Constraint Language) files.
-
-## Index
-
-- [Main Features](#mainfeatures)
+<!-- TOC -->
+- [Introduction](#introduction)
+- [CLI commands](#commands)
 - [Install](#install)
 - [Usage and examples](#usage)
+  - [Help](#help)
   - [List shapes available](#usage-list-shapes)
   - [Set custom CSS styles](#usage-set-custom-styles)
   - [Create form file and dependencies](#usage-create)
 - [Uninstall](#uninstall)
+- [Changelog](#changelog)
+<!-- TOC -->
 
 <br/>
 
-## Main Features <a name="mainfeatures"></a>
+## Introduction <a name="introduction"></a>
 
-- ```sfef list-shapes``` :     List of available shapes (SHACL .ttl files)
+The Solid Front End Form CLI is meant to help create forms on Vue/Angular frameworks from SHACL (Shapes Constraint Language) files.
 
-- ```sfef set-custom-css``` :   Set up custom CSS classes to be used in the form component
+The [```create```](#usage-create) command recreates a ```<form>``` using the rules from a SHACL file on the framework selected.
 
-- ```sfef create``` :          Creates form component following SHACL shape
+The available frameworks are **Vue3** and **Angular2**.
+
+All outputted form components are created without styles.
+
+For both frameworks, all [HTML form elements](https://developer.mozilla.org/en-US/docs/Web/API/HTMLFormElement/elements) have been implemented. For each form element, all possible attributes and values have been taken into consideration.
+
+But, only the ```<input>``` element is considered in the mapping as of now.
+
+Please, check ```BASIC_TYPE_MAP``` in ```constants.ts``` for a mapping between ```sh:datatype``` and basic components and its types.
+
+See [Changelog](#changelog) for the current status of the CLI.
+
+```mermaid
+---
+title: The 'create' diagram flow from .ttl shape to the FE 'form' component
+---
+flowchart LR
+    A(SHACL\n.ttl):::bold
+    B(JSONLD)
+    C(custom\nJSON)
+    D(form\ncomponent):::bold
+    E(BasicInput\nBasicFieldset\nBasicButton\nBasicTextarea\nBasicSelect)
+    A --> B
+    B --> C
+    C --> D
+    subgraph DE[FE framework]
+        D <-. dependecies .-> E
+    end
+    classDef bold stroke-width:3px
+```
+
+<br/>
+
+## CLI commands <a name="commands"></a>
+
+- ```sfef set-custom-css``` :
+    Set up custom CSS classes to be used in the FE form component.
+
+- ```sfef create -f <framework> -s <shape> [-c]``` :
+    Creates the form (following SHACL shape) and required dependencies according to the selected framework.
+
+- ```sfef list-shapes``` :
+    List of available shapes (SHACL .ttl files).
 
 <br/>
 
 ## Install <a name="install"></a>
 
-- Solid-sfef-cli is a development CLI tool, it is recommened to install it using ```--global``` option.
+- Solid-sfef-cli is a development CLI tool, it is recommended to install it using ```--global``` parameter. The following commands can be used:
 
     ```bash
-    npm install @solidlab/solid-fef-cli --global
+    npm install @solidlab/solid-sfef-cli --global
     ```
 
     or
 
     ```bash
-    npm i @solidlab/solid-fef-cli -g
+    npm i @solidlab/solid-sfef-cli -g
     ```
 
-- It could also be install locally as a dev dependency using ```--save-dev``` option.
+- It could also be installed locally as a dev dependency using ```--save-dev``` parameter. The following commands can be used:
 
     ```bash
-    npm install @solidlab/solid-fef-cli --save-dev
+    npm install @solidlab/solid-sfef-cli --save-dev
     ```
 
     or
 
     ```bash
-    npm i @solidlab/solid-fef-cli -D
+    npm i @solidlab/solid-sfef-cli -D
     ```
 
 <br/>
 
 ## Usage and examples<a name="usage"></a>
 
-Print out the commands and options in the CLI tool
+**The current section bash commands are under the assumption that the installation was done globally**.
 
-```bash
-sfef help
-```
+If the installation was done **locally** bash commands should be adapted accordingly.
 
-<br/>
+e.g.
 
-### List shapes available <a name="usage-list-shapes"></a>
-
-List the actual available shapes inside the solid-fef-cli package.
+instead of
 
 ```bash
 sfef list-shapes
 ```
 
-Example of path shape location: ```'/Users/myname/node_modules/@solidlab/solid-fef-cli/.assets/shacl/'```
+use
+
+```bash
+node . list-shapes
+```
+
+### Help <a name="help"></a>
+
+Use the help command to print out the commands and parameters available in the CLI tool.
+
+```bash
+sfef help
+```
 
 <br/>
 
@@ -87,12 +138,12 @@ The command asks for CSS classes on:
 - ```<form>``` element
 - ```<div>``` wrapper around input and label
 - ```<label>``` element
-- ```<em>``` element which contains additional information binded to the label (```sh:description```)
+- ```<em>``` element which contains additional information bound to the label (```sh:description```)
 - ```<input>``` element
 
-The custom classes are stored in project root under filename **form-custom-classes.json**.
+The custom classes are stored in the project root under filename **form-custom-classes.json**.
 
-Example of custom CSS classes json structure:
+Example of custom CSS classes JSON structure:
 
 ```json
 [
@@ -119,41 +170,46 @@ Example of custom CSS classes json structure:
 
 ### Create form file and dependencies <a name="usage-create"></a>
 
-Creates the form component according to frame selected (vue/angular) and the shape (.ttl file).
+Creates the form component according to the frame selected (vue or angular) and the shape (.ttl file).
+
+The ```create``` command has 2 required parameters (```--framework``` and ```--shape```) and 1 optional parameter (```--css```).
 
 ```bash
-sfef create --framework [vue/angular] --shape [fileName]
+sfef create --framework <vue/angular> --shape <fileName/Path>
 ```
 
 or
 
 ```bash
-sfef create -f [vue/angular] -s [fileName]
+sfef create -f <vue/angular> -s <fileName/filePath>
 ```
 
-With the optional parameter ```--css```, the component file will include the css classes available in **form-custom-classes.json**
+With the optional parameter ```--css```, the component file will include the css classes available in **form-custom-classes.json**.
+This JSON file needs to be created using the [```set-custom-css```](#usage-set-custom-styles) command.
 
 ```bash
-sfef create --framework [vue/angular] --shape [fileName] --css
+sfef create --framework <vue/angular> --shape <fileName/filePath> --css
 ```
 
 or
 
 ```bash
-sfef create -f [vue/angular] -s [fileName] --c
+sfef create -f <vue/angular> -s <fileName/filePath> --c
 ```
 
-The fileName could be an **absolute path** or a **relative path** (in the solid-fef-cli package).
+The shape could be an **absolute path** or a **file name (relative path)**.
+The relative path refers to the solid-sfef-cli package.
+Check available .ttl file names using ```sfef list-shapes``` command.
 
 examples of valid **fileName** values:
 
-- ```adresregister-SHACL```
+- ```'adresregister-SHACL'```
 
-    relative path expected to be in cli package. Check available .ttl file names using ```sfef list-shapes``` command.
+    a .ttl file name from ```'.assets/shacl'``` folder in the cli package.
 
-- ```/Users/myname/Documents/GIT/myProject/.shapes/my-project-shape.ttl```
+- ```'/Users/myname/Documents/GIT/myProject/.shapes/my-project-shape.ttl'```
 
-    absolute path
+    an absolute path.
 
 <br/>
 
@@ -335,11 +391,11 @@ sfef create -f angular -s another-example -c
 
 Executing above command will create the ```FormAnotherExample.component.html``` and ```FormAnotherExample.component.ts``` file in ```src/app/FormAnotherExample``` folder along with ```BasicInput``` depency component.
 
-The ```another-example.ttl``` includes various input types ```text``` and ```email```.
+The ```another-example.ttl``` shape includes ```text``` and ```email``` input types.
 
 Being ```'Given name'```, ```'Family name'```, ```'Country'```, ```'City'```, ```'Street Line'```, ```'Postal code'``` and ```'Organization name'``` required fields.
 
-As the optional ```-c``` (```--css```) is also present, the css classes from ```form-custom-classes.json``` are also applied.
+As the optional parameter ```-c``` (```--css```) is also present, thus the css classes from ```form-custom-classes.json``` are applied to corresponding elements.
 
 ```json
 [
@@ -524,6 +580,20 @@ when all fields are filled properly:
 
 <br/>
 
+### List shapes available <a name="usage-list-shapes"></a>
+
+List the actual available shapes inside the solid-sfef-cli package.
+
+```bash
+sfef list-shapes
+```
+
+A part from the listed shapes, the ```create``` command also allows to use global path for any shape file.
+
+Example of package's shapes folder path on OSX: ```'/Users/myname/node_modules/@solidlab/solid-sfef-cli/.assets/shacl/'```
+
+<br/>
+
 ## Uninstall <a name="uninstall"></a>
 
 To uninstall, simply run:
@@ -531,23 +601,73 @@ To uninstall, simply run:
 - for global installation:
 
     ```bash
-    npm uninstall @solidlab/solid-fef-cli --global
+    npm uninstall @solidlab/solid-sfef-cli --global
     ```
 
     or
 
     ```bash
-    npm rm @solidlab/solid-fef-cli -g
+    npm rm @solidlab/solid-sfef-cli -g
     ```
 
 - for development installation:
 
     ```bash
-    npm uninstall @solidlab/solid-fef-cli --save-dev
+    npm uninstall @solidlab/solid-sfef-cli --save-dev
     ```
 
     or
 
     ```bash
-    npm rm @solidlab/solid-fef-cli -D
+    npm rm @solidlab/solid-sfef-cli -D
     ```
+
+<br/>
+
+## Changelog <a name="changelog"></a>
+
+### version 0.1.0 - January 2024
+
+#### Limitation
+
+The ```create``` functionality is adapted to a small amount of shape scenarios.
+See the .ttl files in the ```./assets/shacl/``` folder for some examples.
+
+##### ```BasicInput``` component
+
+As a result of this scope scenarios, only the HTML ```<input>``` element is considered.
+
+See ```BASIC_TYPE_MAP``` in ```constants.ts``` for mapping between shape (```sh:property```) and the corresponding Basic element (as well as type value).
+
+e.g.
+
+```js
+    ...
+    ['email', ['BasicInput', 'email']],
+    ['string', ['BasicInput', 'text']],
+    ['lang String', ['BasicInput', 'text']],
+    ['boolean', ['BasicInput', 'checkbox']],
+    ['integer', ['BasicInput', 'number']],
+    ...
+```
+
+##### ```<input>```
+
+Only a small amount of available attributes are taken in account: ```id```, ```name```, ```form```, ```type```, ```pattern```, ```required``` and ```list```.
+
+And for the ```type``` attribute only some values are considered: ```text```, ```number```, ```checkbox```, ```email```, ```url```, ```date```, ```time```, ```datetime-local``` and ```month```.
+
+##### ```<label>```
+
+Related to the  ```<label>``` element, the value is coming from ```sh:name``` (or ```sh:path```).
+
+On top, an option to add additional information to the label is available. The value is coming from ```sh:description``` and set in a  ```<span>``` element.
+Then, it is up to developer to style it properly (e.g. second line, :hover, floating,...).
+
+#### Ready to grow
+
+Anyway, in both frameworks, the basic HTML forms elements has been created, and are ready to be implemented.
+
+The ```<input>```, ```<button>```, ```<fieldset>```, ```<select>``` and ```<textarea>``` components are created following expected [HTML markup](https://developer.mozilla.org/en-US/docs/Web/API/HTMLFormElement/elements), with all the possible attributes and values.
+
+So, the package is ready to be extended for any particular shapes scenarios, or simply be custom adapted.
