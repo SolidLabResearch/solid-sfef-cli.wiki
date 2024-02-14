@@ -369,15 +369,15 @@ Which will look like:
 
 and with a some minimal styling:
 
-<img
-    src=".assets/images/vue_example_form_styling.png"
+<img 
+    src="https://raw.githubusercontent.com/SolidLabResearch/solid-sfef-cli/main/.assets/images/vue_example_form_styling.png"
     width="400"
     alt="form with styling"/>
 
 when all fields are filled properly:
 
-<img
-    src=".assets/images/vue_example_form_styling_ok.png"
+<img 
+    src="https://raw.githubusercontent.com/SolidLabResearch/solid-sfef-cli/main/.assets/images/vue_example_form_styling_ok.png"
     width="400"
     alt="form with styling and filled correctly"/>
 
@@ -559,22 +559,22 @@ export class FormAnotherExample {
 
 Which will look like:
 
-<img
-    src=".assets/images/angular_example_form_no_styling.png"
+<img 
+    src="https://raw.githubusercontent.com/SolidLabResearch/solid-sfef-cli/main/.assets/images/angular_example_form_no_styling.png"
     width="400"
     alt="form without styling"/>
 
 and with a some minimal styling:
 
-<img
-    src=".assets/images/angular_example_form_styling.png"
+<img 
+    src="https://raw.githubusercontent.com/SolidLabResearch/solid-sfef-cli/main/.assets/images/angular_example_form_styling.png"
     width="400"
     alt="form with styling"/>
 
 when all fields are filled properly:
 
-<img
-    src=".assets/images/angular_example_form_styling_ok.png"
+<img 
+    src="https://raw.githubusercontent.com/SolidLabResearch/solid-sfef-cli/main/.assets/images/angular_example_form_styling_ok.png"
     width="400"
     alt="form with styling and filled correctly"/>
 
