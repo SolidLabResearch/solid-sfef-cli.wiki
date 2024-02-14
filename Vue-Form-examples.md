@@ -13,14 +13,14 @@ As previously commented all possible attributes an interdependencies are taking 
 
 e.g. for **BasicInput.vue**:
 
-for the **input** element, we are considering following attributes :
+for the `<input>` element, we are considering following attributes :
 
-_type, id, name, accept, alt, autocomplete, capture, checked, dirname, disabled, form, formaction, formenctype, formmethod, formvalidate, formtarget, height, list, max, maxlength, min, minlength, multiple, pattern, placeholder, popovertarget, popovertargetaction, readonly, required, size, src, step, value_ and  _width_, along with some CSS classes.
+_`type`, `id`, `name`, `accept`, `alt`, `autocomplete`, `capture`, `checked`, `dirname`, disabled, form, formaction, formenctype, formmethod, formvalidate, formtarget, height, list, max, maxlength, min, minlength, multiple, pattern, placeholder, popovertarget, popovertargetaction, readonly, required, size, src, step, value_ and  _width_, along with some CSS classes.
 
-On the wrapper element (around the label and input) it's possible to add one or more CSS classes (inputWrapperClass).
+On the wrapper element (around the `<label>` and `<input>`) it's possible to add one or more CSS classes (_inputWrapperClass_).
 
-Related to the label, there's again an option to add one or more CSS classes to it (inputLabelClass)
-The possibility to add additional information (floating, second line, hover,..) is also available, along with one or more CSS classes (inputAdditionalInfo and inputLabelInfoClass).
+Related to the `<label>`, there's again an option to add one or more CSS classes to it (_inputLabelClass_)
+The possibility to add additional information (floating, second line, hover,..) is also available, along with one or more CSS classes (_inputAdditionalInfo_ and _inputLabelInfoClass_).
 
 ```vue
         <BasicInput
