@@ -58,3 +58,316 @@ which translates to following html markup:
     <input _ngcontent-ng-c3906567414="" class="my-css-class ng-untouched ng-pristine ng-valid" type="text" id="Id001" ng-reflect-is-disabled="false" ng-reflect-model="" name="Id001" form="myFormId" placeholder="enter your Name" required="true" aria-describedby="Id001-info">
 </div>
 ```
+
+## FormExample.component.html code
+
+```html
+<form id="{{ formId }}">
+    <app-basic-input
+        inputType="text"
+        inputId="gender-0-2"
+        inputName="gender-0-2"
+        inputForm="person"
+        inputWrapperClass=""
+        inputClass=""
+        inputLabel="Gender"
+        inputLabelClass="input-label "
+        inputListId="list-gender-0-2"
+        inputListOptions='[{"label":"Female","value":"female"},{"label":"Male","value":"male"}]'
+    ></app-basic-input>
+    <app-basic-input
+        inputId="Id001"
+        inputName="Id001"
+        inputWrapperClass="wrapper-custom-css"
+        inputLabel="Name"
+        inputLabelClass="label-custom-css"
+        inputLabelInfoClass="add-label-custom-css-1"
+        inputAdditionalInfo="Please, type your name as written on your ID card"
+        inputClass="my-css-class"
+        inputForm="{{ formId }}"
+        inputPlaceholder="enter your Name"
+        inputRequired="true"
+    ></app-basic-input>
+    <app-basic-input
+        inputId="Id002"
+        inputName="Id002"
+        inputWrapperClass="wrapper-custom-css"
+        inputLabel="Surname"
+        inputLabelClass="label-custom-css"
+        inputLabelInfoClass="add-label-custom-css-1"
+        inputAdditionalInfo="Please, type your surname as written on your ID card"
+        inputClass="my-css-class"
+        inputForm="{{ formId }}"
+        inputDisabled="true"
+        inputPlaceholder="enter your Surname"
+    ></app-basic-input>
+    <app-basic-input
+        inputId="Id003"
+        inputName="Id003"
+        inputType="number"
+        inputWrapperClass="wrapper-custom-css"
+        inputLabel="Age"
+        inputLabelClass="label-custom-css label-custom-css-var"
+        inputLabelInfoClass="add-label-custom-css-1"
+        inputAdditionalInfo="Please, type your age on years"
+        inputClass="my-css-class"
+        inputForm="{{ formId }}"
+    ></app-basic-input>
+    <app-basic-input
+        inputId="Id004"
+        inputName="Id004"
+        inputType="date"
+        inputWrapperClass="wrapper-custom-css"
+        inputLabel="Birthday"
+        inputLabelClass="label-custom-css"
+        inputClass="my-css-class"
+        inputForm="{{ formId }}"
+    ></app-basic-input>
+    <app-basic-input
+        inputId="Id005"
+        inputName="Id005"
+        inputType="email"
+        inputWrapperClass="wrapper-custom-css"
+        inputLabel="Email"
+        inputLabelClass="label-custom-css label-custom-css-var"
+        inputLabelInfoClass="add-label-custom-css-1"
+        inputAdditionalInfo="Add your electronic address"
+        inputClass="my-css-class"
+        inputForm="{{ formId }}"
+        inputRequired="true"
+    ></app-basic-input>
+    <app-basic-input
+        inputId="Id006"
+        inputName="Id006"
+        inputType="checkbox"
+        inputWrapperClass="wrapper-custom-css"
+        inputLabel="Are you sleep?"
+        inputLabelClass="label-custom-css label-custom-css-var"
+        inputLabelInfoClass="add-label-custom-css-1"
+        inputAdditionalInfo="Do you agree with this sentences?"
+        inputClass="my-css-class"
+        inputForm="{{ formId }}"
+    ></app-basic-input>
+    <app-basic-input
+        inputId="Id007"
+        inputName="Id007"
+        inputType="checkbox"
+        inputWrapperClass="wrapper-custom-css"
+        inputLabel="Do you like it?"
+        inputLabelClass="label-custom-css label-custom-css-var"
+        inputLabelInfoClass="add-label-custom-css-1"
+        inputAdditionalInfo="Do you agree with this sentences?"
+        inputClass="my-css-class"
+        inputForm="{{ formId }}"
+        inputChecked
+    ></app-basic-input>
+    <app-basic-input
+        inputId="Id008"
+        inputName="Id008"
+        inputType="image"
+        inputWrapperClass="wrapper-custom-css"
+        inputLabel="Button type image"
+        inputLabelClass="label-custom-css label-custom-css-var"
+        inputLabelInfoClass="add-label-custom-css-1"
+        inputAdditionalInfo="The image is 150x300px, but it's wider due to flex styling"
+        inputClass="my-css-class"
+        inputForm="{{ formId }}"
+        inputAlt="alt text for image"
+        inputSrc="https://cdn.pixabay.com/photo/2013/07/12/17/41/button-152243_960_720.png"
+        inputHeight="150"
+        inputWidth="300"
+    ></app-basic-input>
+    <app-basic-input
+        inputId="Id009"
+        inputName="Id009"
+        inputWrapperClass="wrapper-custom-css"
+        inputLabel="Choose your favourite ice-cream flavor"
+        inputLabelClass="label-custom-css"
+        inputClass="my-css-class"
+        inputForm="{{ formId }}"
+        inputListId="fav-ice-cream"
+        inputListOptions='[{"label":"Chocolate","value":"xoco"},{"label":"Coconut","value":"coco"},{"label":"Mint","value":"mint"},{"label":"Strawberry","value":"strawberry"}]'
+        inputPlaceholder="Select your favourite ice-cream"
+    ></app-basic-input>
+    <app-basic-input
+        inputId="Id010"
+        inputName="Id010"
+        inputWrapperClass="wrapper-custom-css"
+        inputLabel="Postal code"
+        inputLabelClass="label-custom-css label-custom-css-var"
+        inputClass="my-css-class"
+        inputForm="{{ formId }}"
+        inputPattern="[a-z A-Z]{2}[0-9]{4}"
+        inputPlaceholder="Type postal code: 2 letters + 4 digits"
+    ></app-basic-input>
+    <app-basic-input
+        inputId="Id011"
+        inputName="Id011"
+        inputType="range"
+        inputWrapperClass="wrapper-custom-css"
+        inputLabel="Select a range (in steps ... 0, 25, 50, 75, 100)"
+        inputLabelClass="label-custom-css label-custom-css-var"
+        inputClass="my-css-class"
+        inputForm="{{ formId }}"
+        inputMin="0"
+        inputMax="100"
+        inputStep="10"
+        inputValue="40"
+    ></app-basic-input>
+    <div class="wrapper-custom-css">
+        <app-basic-input
+            inputId="Id012-a"
+            inputName="Id012"
+            inputType="radio"
+            inputWrapperClass="wrapper-custom-css-alt"
+            inputLabel="Click for baguette"
+            inputLabelClass="label-custom-css"
+            inputClass="my-css-class"
+            inputForm="{{ formId }}"
+            inputValue="baguette"
+        ></app-basic-input>
+        <app-basic-input
+            inputId="Id012-b"
+            inputName="Id012"
+            inputType="radio"
+            inputWrapperClass="wrapper-custom-css-alt"
+            inputLabel="Click for croissant"
+            inputLabelClass="label-custom-css"
+            inputClass="my-css-class"
+            inputForm="{{ formId }}"
+            inputValue="croissant"
+        ></app-basic-input>
+        <app-basic-input
+            inputId="Id012-c"
+            inputName="Id012"
+            inputType="radio"
+            inputWrapperClass="wrapper-custom-css-alt"
+            inputLabel="Click for focaccia"
+            inputLabelClass="label-custom-css"
+            inputClass="my-css-class"
+            inputForm="{{ formId }}"
+            inputValue="focaccia"
+        ></app-basic-input>
+    </div>
+    <app-basic-input
+        inputId="Id013"
+        inputName="Id013"
+        inputType="button"
+        inputWrapperClass="wrapper-custom-css-alt"
+        inputLabel="Click to show/hide a popup"
+        inputValue="Click for popup"
+        inputLabelClass="label-custom-css"
+        inputClass="my-css-class"
+        inputForm="{{ formId }}"
+        inputPopovertarget="popup-id"
+    ></app-basic-input>
+    <app-basic-input
+        inputId="Id014"
+        inputName="Id014"
+        inputType="reset"
+        inputWrapperClass="wrapper-custom-css-alt"
+        inputLabel="Button <input type='reset'/>"
+        inputValue="reset-button-clicked"
+        inputLabelClass="label-custom-css"
+        inputClass="my-css-class"
+        inputForm="{{ formId }}"
+        inputPopovertarget="popup-id"
+    ></app-basic-input>
+    <app-basic-input
+        inputId="Id015"
+        inputName="Id015"
+        inputType="submit"
+        inputWrapperClass="wrapper-custom-css-alt"
+        inputLabel="Button <input type='submit'/>"
+        inputValue="submit-button-clicked"
+        inputLabelClass="label-custom-css"
+        inputClass="my-css-class"
+        inputForm="{{ formId }}"
+        inputPopovertarget="popup-id"
+    ></app-basic-input>
+
+    <div popover id="popup-id">
+        <h2>William Shakespeare, All's Well That Ends Well</h2>
+        <h3>Quote</h3>
+        <p>
+            "Love all, trust a few, Do wrong to none: be able for thine enemy Rather in power
+            than use; and keep thy friend Under thy own life's key: be check'd for silence, But
+            never tax'd for speech.""
+        </p>
+    </div>
+</form>
+
+<form id="{{ formId2 }}">
+    <app-basic-text-area
+        textAreaId="Id016"
+        textAreaName="Id016"
+        textAreaForm="{{ formId2 }}"
+        textAreaWrapperClass="wrapper-custom-css-alt"
+        textAreaLabel="Write a sentence"
+        textAreaLabelClass="label-custom-css label-custom-css-var"
+        textAreaClass="my-css-class"
+    ></app-basic-text-area>
+    <app-basic-text-area
+        textAreaId="Id017"
+        textAreaName="Id017"
+        textAreaForm="{{ formId2 }}"
+        textAreaWrapperClass="wrapper-custom-css-alt"
+        textAreaLabel="Write another sentence"
+        textAreaLabelClass="label-custom-css label-custom-css-var"
+        textAreaClass="my-css-class"
+        textAreaRows="3"
+        textAreaValue="Hello there...."
+        textAreaRequired="true"
+        textAreaDisabled="true"
+    ></app-basic-text-area>
+    <app-basic-fieldset
+        fieldsetClass="fieldset-custom"
+        fieldsetLegendClass="fieldset-legend-custom"
+        fieldsetName="radio-set-name"
+        fieldsetForm="{{ formId2 }}"
+        fieldsetDisabled="false"
+        fieldsetLegend="Choose your <strong>favorite</strong> breakfast for today *"
+        fieldsetInputs='[{"label":"Fruit","value":"fruit","id":"fruit-id"},{"label":"Cereals &amp; milk","value":"cereals-milk","checked":true},{"label":"French toast &amp; jam","value":"toast-jam"},{"label":"Sausage &amp; beans","value":"sausage-beans","disabled":true},{"label":"Scrambled eggs &amp; bacon","value":"eggs-bacon","required":true}]'
+        fieldsetType="radio"
+    ></app-basic-fieldset>
+    <app-basic-select
+        selectId="Id018"
+        selectName="Id018"
+        selectForm="{{ formId2 }}"
+        selectWrapperClass="wrapper-custom-css-alt"
+        selectLabel="Select an option: "
+        selectLabelClass="label-custom-css label-custom-css-var"
+        selectClass="my-css-class"
+        selectOptions='[{"label":"Please select an option","value":" ","disabled":true,"selected":true},{"label":"Andrew Ash","value":"aaa"},{"label":"Brice Brown","value":"bbb"},{"label":"Cecile Crown","value":"ccc"},{"label":"Diana Doe","value":"ddd"},{"label":"Edgar Eddington","value":"eee"}]'
+    ></app-basic-select>
+    <app-basic-select
+        selectId="Id019"
+        selectName="Id019"
+        selectForm="{{ formId2 }}"
+        selectWrapperClass="wrapper-custom-css-alt"
+        selectLabel="Select another option: "
+        selectLabelClass="label-custom-css label-custom-css-var"
+        selectClass="my-css-class"
+        selectOptions='[{"label":"Please select an option","value":" ","disabled":true,"selected":true}]'
+        selectOptionsGroup='[{"label":"Group 1","disabled":false,"options":[{"label":"Andrew Ash","value":"aaa"},{"label":"Brice Brown","value":"bbb"}]},{"label":"Group 2","disabled":false,"options":[{"label":"Cecile Crown","value":"ccc"},{"label":"Diana Doe","value":"ddd"},{"label":"Edgar Eddington","value":"eee"}]}]'
+    ></app-basic-select>
+    <app-basic-button
+        buttonId="Id020"
+        buttonName="Id020"
+        buttonClass="custom-class"
+        buttonForm="{{ formId2 }}"
+        buttonType="reset"
+        buttonValue="click-reset-button"
+        buttonInnerHTML="This is a <strong>RESET</strong> button"
+    ></app-basic-button>
+    <app-basic-button
+        buttonId="Id021"
+        buttonName="Id021"
+        buttonClass="custom-class"
+        buttonForm="{{ formId2 }}"
+        buttonType="submit"
+        buttonValue="click-submit-button"
+        buttonInnerHTML="This is a <strong>SUBMIT</strong> button"
+    ></app-basic-button>
+</form>
+```
