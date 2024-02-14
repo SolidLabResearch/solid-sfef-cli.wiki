@@ -371,3 +371,33 @@ which translates to following html markup:
     ></app-basic-button>
 </form>
 ```
+
+## FormExample.component.ts code
+
+```ts
+import { Component, ViewEncapsulation } from '@angular/core';
+import { BasicInputComponent } from '../BasicInput/BasicInput.component';
+import { BasicFieldsetComponent } from '../BasicFieldset/BasicFieldset.component';
+import { BasicButtonComponent } from '../BasicButton/BasicButton.component';
+import { BasicTextAreaComponent } from '../BasicTextArea/BasicTextArea.component';
+import { BasicSelectComponent } from '../BasicSelect/BasicSelect.component';
+
+@Component({
+  selector: 'app-form',
+  standalone: true,
+  imports: [
+    BasicInputComponent,
+    BasicFieldsetComponent,
+    BasicButtonComponent,
+    BasicTextAreaComponent,
+    BasicSelectComponent
+  ],
+  templateUrl: './form.component.html',
+  styleUrl: './form.component.scss',
+  encapsulation: ViewEncapsulation.None
+})
+export class FormComponent {
+  formId: string = 'myFormId';
+  formId2: string = 'myFormId2';
+}
+```
