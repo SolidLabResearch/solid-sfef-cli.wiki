@@ -33,7 +33,7 @@ The possibility to add additional information (floating, second line, hover,..) 
             inputLabel="Place name *"
             inputAdditionalInfo="Name of the place or area."
             inputLabelClass="input-label"
-            inputLabelInfoClass="input-label--floating xtra-info"
+            inputLabelInfoClass="input-label--floating, xtra-info"
             :inputRequired="true"
         />
 ```
