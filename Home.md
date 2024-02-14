@@ -1,3 +1,3 @@
-- Solid FE Form CLI
+- [Solid FE Form CLI](https://github.com/SolidLabResearch/solid-sfef-cli/wiki/0-%E2%80%90-Solid-FE-Form-CLI)
 - Vue Basic Form elements examples
 - Angular Basic Form elements examples
