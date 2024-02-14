@@ -362,8 +362,8 @@ export default defineComponent({
 
 Which will look like:
 
-<img
-    src=".assets/images/vue_example_form_no_styling.png"
+<img 
+    src="https://raw.githubusercontent.com/SolidLabResearch/solid-sfef-cli/main/.assets/images/vue_example_form_no_styling.png"
     width="400"
     alt="form without styling"/>
 
