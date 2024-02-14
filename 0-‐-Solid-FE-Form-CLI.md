@@ -1,5 +1,3 @@
-# Solid FE Form CLI
-
 <!-- TOC -->
 - [Introduction](#introduction)
 - [CLI commands](#commands)
