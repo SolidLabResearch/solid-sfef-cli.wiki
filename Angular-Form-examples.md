@@ -46,8 +46,12 @@ The possibility to add additional information (floating, second line, hover,..) 
 ```html
 <div _ngcontent-ng-c3906567414="" class="basic-input wrapper-custom-css">
     <div _ngcontent-ng-c3906567414="" v-else="" class="label-custom-css">
-        <label _ngcontent-ng-c3906567414="" for="Id001"> Name </label>
-        <span _ngcontent-ng-c3906567414="" class="add-label-custom-css-1" id="Id001-info"> Please, type your name as written on your ID card </span>
+        <label _ngcontent-ng-c3906567414="" for="Id001">
+            Name
+        </label>
+        <span _ngcontent-ng-c3906567414="" class="add-label-custom-css-1" id="Id001-info">
+            Please, type your name as written on your ID card
+        </span>
     </div>
     <input _ngcontent-ng-c3906567414="" class="my-css-class ng-untouched ng-pristine ng-valid" type="text" id="Id001" ng-reflect-is-disabled="false" ng-reflect-model="" name="Id001" form="myFormId" placeholder="enter your Name" required="true" aria-describedby="Id001-info">
 </div>
