@@ -1,3 +1,3 @@
 - [Solid FE Form CLI](https://github.com/SolidLabResearch/solid-sfef-cli/wiki/0-%E2%80%90-Solid-FE-Form-CLI)
-- [Vue Basic Form elements examples](https://github.com/SolidLabResearch/solid-sfef-cli/wiki/1-%E2%80%90-Vue-Form-examples)
-- [Angular Basic Form elements examples](https://github.com/SolidLabResearch/solid-sfef-cli/wiki/2-%E2%80%90-Angular-Form-examples)
+- [Vue Basic Form elements](https://github.com/SolidLabResearch/solid-sfef-cli/wiki/1-%E2%80%90-Vue-Form-examples)
+- [Angular Basic Form elements](https://github.com/SolidLabResearch/solid-sfef-cli/wiki/2-%E2%80%90-Angular-Form-examples)
