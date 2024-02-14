@@ -43,6 +43,8 @@ The possibility to add additional information (floating, second line, hover,..) 
     ></app-basic-input>
 ```
 
+which translates to following html markup:
+
 ```html
 <div _ngcontent-ng-c3906567414="" class="basic-input wrapper-custom-css">
     <div _ngcontent-ng-c3906567414="" v-else="" class="label-custom-css">
