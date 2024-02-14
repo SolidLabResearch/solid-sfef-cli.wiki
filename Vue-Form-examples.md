@@ -15,7 +15,7 @@ e.g. for **BasicInput.vue**:
 
 for the `<input>` element, we are considering following attributes :
 
-_`type`, `id`, `name`, `accept`, `alt`, `autocomplete`, `capture`, `checked`, `dirname`, disabled, form, formaction, formenctype, formmethod, formvalidate, formtarget, height, list, max, maxlength, min, minlength, multiple, pattern, placeholder, popovertarget, popovertargetaction, readonly, required, size, src, step, value_ and  _width_, along with some CSS classes.
+_`type`, `id`, `name`, `accept`, `alt`, `autocomplete`, `capture`, `checked`, `dirname`, `disabled`, `form`, `formaction`, `formenctype`, `formmethod`, `formvalidate`, `formtarget`, `height`, `list`, `max`, `maxlength`, `min`, `minlength`, `multiple`, `pattern`, `placeholder`, `popovertarget`, `popovertargetaction`, `readonly`, `required`, `size`, `src`, `step`, `value`_ and  _`width`_, along with some CSS classes.
 
 On the wrapper element (around the `<label>` and `<input>`) it's possible to add one or more CSS classes (_inputWrapperClass_).
 
@@ -498,7 +498,7 @@ export default defineComponent({
 
 ## FormExample.vue with minimal styles
 
-The outline color **green** and **red** around the form elements are using default pseudo-classes **:valid** and **:invalid** as an indication of the default form validation.
+The outline color **green** and **red** around the form elements are using default pseudo-classes `:valid` and `:invalid` as an indication of the default form validation.
 
 
 
