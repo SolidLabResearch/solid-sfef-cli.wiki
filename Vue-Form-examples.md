@@ -494,7 +494,7 @@ export default defineComponent({
 
 ![image](https://github.com/SolidLabResearch/solid-sfef-cli/assets/127122965/775829c1-5f6e-4575-86a7-02f6d1b9d87c)
 
-(Render form in Chrome)
+(screenshot from Chrome)
 
 ## FormExample.vue with minimal styles
 
@@ -504,4 +504,4 @@ The outline color **green** and **red** around the form elements are using defau
 
 ![image](https://github.com/SolidLabResearch/solid-sfef-cli/assets/127122965/520c5fe3-b27e-4b94-9bfc-4af90fdc63ea)
 
-(Render form in Chrome)
+(screenshot from Chrome)
