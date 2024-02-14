@@ -1,5 +1,3 @@
-# Angular Form examples
-
 The files **FormExample** is intended to show/test the options available in pre-defined Angular Basic components:
 
 - BasicButton/BasicButton.component.html
@@ -59,7 +57,7 @@ which translates to following html markup:
 </div>
 ```
 
-## FormExample.component.html code
+# FormExample.component.html code
 
 ```html
 <form id="{{ formId }}">
@@ -372,7 +370,7 @@ which translates to following html markup:
 </form>
 ```
 
-## FormExample.component.ts code
+# FormExample.component.ts code
 
 ```ts
 import { Component, ViewEncapsulation } from '@angular/core';
@@ -402,13 +400,13 @@ export class FormComponent {
 }
 ```
 
-## FormExample.vue without styles
+# FormExample.vue without styles
 
 ![image_Angular_no_styles](https://github.com/SolidLabResearch/solid-sfef-cli/assets/127122965/f5b9aa99-08a6-4617-9c7e-7f8cc8513a63)
 
 (screenshot from Chrome)
 
-## FormExample.vue with minimal styles
+# FormExample.vue with minimal styles
 
 The outline color **green** and **red** around the form elements are using default pseudo-classes `:valid` and `:invalid` as an indication of the default form validation.
 
