@@ -495,12 +495,11 @@ export default defineComponent({
 # FormExample.vue without styles
 
 ![Form without styles](https://github.com/SolidLabResearch/solid-sfef-cli/assets/127122965/775829c1-5f6e-4575-86a7-02f6d1b9d87c)
-
+(screenshot from Chrome)
 
 # FormExample.vue with minimal styles
 
 The outline color **green** and **red** around the form elements are using default pseudo-classes `:valid` and `:invalid` as an indication of the default form validation.[^1]
 
 ![Form with minimal styles](https://github.com/SolidLabResearch/solid-sfef-cli/assets/127122965/520c5fe3-b27e-4b94-9bfc-4af90fdc63ea)
-
-[^1]: screenshot from Chrome
+(screenshot from Chrome)
